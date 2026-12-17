@@ -1,98 +1,522 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/Producer (pypdf)
+/Title (Adham Qanir \055 QA Engineer CV)
+/Author (Adham Qanir)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (mailto:adhamqaneer778@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 313.8186 760.7698 442.545 772.2898 ] /Subtype /Link /Type /Annot
+/Annots [ 5 0 R 10 0 R 11 0 R 12 0 R ]
+/Contents 6 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 7 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/adham-qaneer-a53b27364?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
->> /Border [ 0 0 0 ] /Rect [ 260.6394 748.1698 296.9274 759.6898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (mailto\072adhamqaneer778\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 313.8186 760.7698 442.545 772.2898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/Adhamqaneer)
->> /Border [ 0 0 0 ] /Rect [ 304.761 748.1698 334.6362 759.6898 ] /Subtype /Link /Type /Annot
+/Length 8221
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 42 784.8898 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 4 Tm /F2 17 Tf 21 TL 78.0558 0 Td (Adham Abdelhamid Mohammad Amin Qanir) Tj T* -78.0558 0 Td ET
+Q
+Q
+q
+1 0 0 1 42 772.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.6 Tf 12.6 TL 131.3994 0 Td (Junior QA Engineer | Manual Testing and Test Automation) Tj T* -131.3994 0 Td ET
+Q
+Q
+q
+1 0 0 1 42 759.6898 cm
+q
+BT 1 0 0 1 0 3 Tm 110.7306 0 Td 12.6 TL /F1 9.6 Tf 0 0 0 rg (Amman, Jordan | +962 79 333 1300 | ) Tj .121569 .227451 .372549 rg (adhamqaneer778@gmail.com) Tj T* -110.7306 0 Td ET
+Q
+Q
+q
+1 0 0 1 42 747.0898 cm
+q
+.121569 .227451 .372549 RG
+n 197.1162 1.8 m 233.4042 1.8 l S
+n 241.2378 1.8 m 271.1130 1.8 l S
+n 278.9466 1.8 m 314.1594 1.8 l S
+BT 1 0 0 1 0 3 Tm 197.1162 0 Td 12.6 TL /F1 9.6 Tf .121569 .227451 .372549 rg (LinkedIn) Tj 0 0 0 rg ( | ) Tj .121569 .227451 .372549 rg (GitHub) Tj 0 0 0 rg ( | ) Tj .121569 .227451 .372549 rg (Portfolio) Tj T* -197.1162 0 Td ET
+Q
+Q
+q
+1 0 0 1 42 726.0898 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 724.3898 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 511.2756 0 l S
+Q
+Q
+q
+1 0 0 1 42 683.5898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 28.2 Tm /F1 9.6 Tf 12.6 TL (Junior QA Engineer with hands-on experience in manual testing, web test automation \(Selenium, Playwright\), REST API) Tj T* (testing and performance testing with JMeter. Currently a QA Intern building and testing AI agents. Holds a B.Sc. in Data) Tj T* (Science and Artificial Intelligence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 662.5898 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 660.8898 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 511.2756 0 l S
+Q
+Q
+q
+1 0 0 1 42 632.6898 cm
+q
+BT 1 0 0 1 0 15.6 Tm 12.6 TL /F2 9.6 Tf 0 0 0 rg (Testing:) Tj /F1 9.6 Tf ( Test case design and execution, functional, regression and integration testing, defect reporting, requirements) Tj T* (analysis, SDLC, STLC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 620.0898 cm
+q
+BT 1 0 0 1 0 3 Tm 12.6 TL /F2 9.6 Tf 0 0 0 rg (Test Automation:) Tj /F1 9.6 Tf ( Selenium WebDriver, Playwright, C#, MSTest, Page Object Model, data-driven testing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 607.4898 cm
+q
+BT 1 0 0 1 0 3 Tm 12.6 TL /F2 9.6 Tf 0 0 0 rg (API and Performance:) Tj /F1 9.6 Tf ( Postman, REST APIs, Apache JMeter, load and stress testing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 594.8898 cm
+q
+BT 1 0 0 1 0 3 Tm 12.6 TL /F2 9.6 Tf 0 0 0 rg (Databases:) Tj /F1 9.6 Tf ( SQL, PostgreSQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 582.2898 cm
+q
+BT 1 0 0 1 0 3 Tm 12.6 TL /F2 9.6 Tf 0 0 0 rg (Tools and Programming:) Tj /F1 9.6 Tf ( Jira, Zephyr, Azure DevOps, TestRail, Git, GitHub, Excel, Power Automate, Python, C++) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 561.2898 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 559.5898 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 511.2756 0 l S
+Q
+Q
+q
+1 0 0 1 42 541.9898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 3 Tm 12.6 TL /F2 9.6 Tf 0 0 0 rg (QA Intern) Tj /F1 9.6 Tf ( | Al Rowad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 391.2756 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.6 Tf 12.6 TL 37.296 0 Td (Nov 2026 - Present) Tj T* -37.296 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 42 529.3898 cm
+q
+BT 1 0 0 1 2 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3 Tm /F1 9.6 Tf 12.6 TL (Build AI agents and test whether their responses and behavior meet task requirements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 512.7898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 3 Tm 12.6 TL /F2 9.6 Tf 0 0 0 rg (Data Entry Clerk) Tj /F1 9.6 Tf ( | Tara Hotel) Tj T* ET
+Q
+Q
+q
+1 0 0 1 391.2756 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.6 Tf 12.6 TL 29.28 0 Td (Aug 2026 - Nov 2026) Tj T* -29.28 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 42 500.1898 cm
+q
+BT 1 0 0 1 2 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3 Tm /F1 9.6 Tf 12.6 TL (Entered and verified hotel records in Microsoft Excel and SYS hotel management software.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 479.1898 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (TRAINING AND CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 477.4898 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 511.2756 0 l S
+Q
+Q
+q
+1 0 0 1 42 447.2898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 15.6 Tm 12.6 TL /F2 9.6 Tf 0 0 0 rg (Quality Assurance \(Manual and Automation Testing\)) Tj /F1 9.6 Tf  T* (Dalil Academy, Dalil Information Technology | Certificate of Completion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 391.2756 13.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.6 Tf 12.6 TL 28.224 0 Td (May 2026 - Nov 2026) Tj T* -28.224 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 42 426.2898 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (QA PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 424.5898 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 511.2756 0 l S
+Q
+Q
+q
+1 0 0 1 42 408.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.6 Tf 12.6 TL (EduShop E-Commerce Testing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 396.3898 cm
+q
+BT 1 0 0 1 2 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3 Tm /F1 9.6 Tf 12.6 TL (Documented 193 manual test cases, 200 REST API test cases and 36 defects.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 371.1898 cm
+q
+BT 1 0 0 1 2 15.6 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 15.6 Tm /F1 9.6 Tf 12.6 TL (Automated login, registration, product search and cart scenarios using Selenium WebDriver, C#, MSTest and Excel) Tj T* (test data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 345.9898 cm
+q
+BT 1 0 0 1 2 15.6 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 15.6 Tm /F1 9.6 Tf 12.6 TL (Ran JMeter load and stress tests with up to 300 concurrent users, analyzed p95 response times and error rates, and) Tj T* (documented an inventory overselling defect.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 333.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.6 Tf 12.6 TL (WhatsApp Translation Assistant) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 308.1898 cm
+q
+BT 1 0 0 1 2 15.6 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 15.6 Tm /F1 9.6 Tf 12.6 TL (Built an Arabic-English translation agent for text, voice notes and attachments using Python, FastAPI, Gemini and the) Tj T* (WhatsApp Cloud API.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 295.5898 cm
+q
+BT 1 0 0 1 2 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3 Tm /F1 9.6 Tf 12.6 TL (Wrote automated tests for message routing, translation workflows and error handling.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 282.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.6 Tf 12.6 TL (Workflow and Data Integration Testing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 270.3898 cm
+q
+BT 1 0 0 1 2 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3 Tm /F1 9.6 Tf 12.6 TL (Tested Power Apps approval workflows and verified Excel and REST API data synced to SharePoint.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 257.7898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.6 Tf 12.6 TL (Computer Vision Projects) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 245.1898 cm
+q
+BT 1 0 0 1 2 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3 Tm /F1 9.6 Tf 12.6 TL (Built and tested AI Gym Coach \(YOLO, MediaPipe, TCN/GRU\) and People Counter \(Python, OpenCV\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 224.1898 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 222.4898 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 511.2756 0 l S
+Q
+Q
+q
+1 0 0 1 42 192.2898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 15.6 Tm 12.6 TL /F2 9.6 Tf 0 0 0 rg (B.Sc. Data Science and Artificial Intelligence) Tj /F1 9.6 Tf  T* (Al al-Bayt University, Mafraq, Jordan | GPA: Very Good) Tj T* ET
+Q
+Q
+q
+1 0 0 1 391.2756 13.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.6 Tf 12.6 TL 30.8736 0 Td (Sep 2022 - Jun 2026) Tj T* -30.8736 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 42 171.2898 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.8 Tf 13 TL (LANGUAGES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 169.5898 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 511.2756 0 l S
+Q
+Q
+q
+1 0 0 1 42 153.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.6 Tf 12.6 TL (Arabic \(Native\) | English \(Professional\)) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 7 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/F1 8 0 R
+/F2 9 0 R
 >>
 endobj
 8 0 obj
 <<
-/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Author (Adham Qanir) /CreationDate (D:20261212140451+03'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261212140451+03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Adham Qanir - CV) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Count 1 /Kids [ 7 0 R ] /Type /Pages
+/Type /Annot
+/Subtype /Link
+/Rect [ 239.1162 746.5898 275.4042 758.5898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057www\056linkedin\056com\057in\057adham\055qaneer\055a53b27364)
+>>
+/P 4 0 R
 >>
 endobj
 11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2686
+/Type /Annot
+/Subtype /Link
+/Rect [ 283.2378 746.5898 313.113 758.5898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057Adhamqaneer)
 >>
-stream
-Gau`U;0Ua(&q801Quh['\TM.]2Ako3\qEte5R>a1Fq66`/[2[l6mXiBHh-4cOc>?aJ=EEMqiCr4/Bs-fDs!P*"q)udoA<s`n7D^)hqDH_=KK;]9c"QikV#]FSCkH=/cr6BRbb.(KeP[cEambDDKgI^&b=_c%Ar0Z[d/QJT=e<W>ohk?,)+We&_N]3*8,XRYA7>/Fr)]37*l:8(oIpM7jNq28g>2E(oJgC+@mr6/'OqOKuH9\pb//nHaLOI\N79I@&A]Q<1.I^+$;C&.?(RK2`nRn8H0]]mF\;rqsMb6Mi:Lci$s7@>>n"IJ3+TXQJhr^6n6@1J6A,OL*0DW`JS\:fm8.[K>t?JZVqb=fLFW(9[Bt)`=A`429SYmTG=7OAd2LZ&RblfnB12Bn9f0p#AhGdi!seFNaEd5YeGrI=F9=Yh*9L?VMQ2]FRRU?HObA_HD^@0Pfs=Z%$9:&4-&c]D0@'+e94P.H,\M@k'BH$R9mod(\l)<3#tsMGT<o%b@C'WnpX![B+bZ3qqDAL.=iF7oe*kZ_K=[oK4.*;-\U_-DNTc*3a$&RLT[C8Ce\Q/Du9/%n8]/#@/bU;%VD>*Et4i2Ra1n[%rP0Z\7iT0rGW*\gGY2Gee$2Pn7^u[f.l%;i#h6MN]a&o+k#1E'gmp_,gSFPno[;&,qL<,)5IEV<C'+WDTR&##&qOO=LR?;+cL$4!Rh0iDZsFeC3aR0X?U&W0HHIQC8i,R2ajaW8?k@Xr-rV,`L&%t9^$%S&>kUB?u>@o.3]U6B/GIf4j)r>+lG4d8t,70-]nN?Dp3K?C)>1#_Nb/nY]*<$*!eu71o*+QpJ)@4et8@)(Ye2I>53Re=GqXsh.50eW;:9h)U4bt[d"Ue,sgXc@sQL?CZ)!GZD5I^EL3g-aK;Y>Y#XQN&5*':O`\k=^ltrIbVXDM=Cj&5YAds$+DX9=e<&+Z-rXY.$A_^WMo^d/$3]%$;>`qG0,YKMe[Jmk1M/W"8h(:;T9":&bSR$\@q_!)b81Bj`OEL`eY`LH./<lcan<3;2al/`@R0BH#)q_k*s8Bb:#PU=+783X7jKf3_?uo(qRJ'gNQtXtks!^e?olN,5M`[;J4!6f<F-2/L._W#%1ZmRA$5n>a&0R7<;KXf@X-Y29;(`1>grTh9-Oncs(Z**2Qm:P?]>t@kgoFOpEG1[6l+_pHnB<+*bN@p("e&OaX5jO"+l"Y6/\9g>]-@"1M2AU@_dMor7ARIg491S:d\[6Di#mY7LYZ%<NLJqHhFDdX,^KWlGq@Ss*rMsCtPBPqMhD]rHbbs_1^?^D::^O"`pAS'd`=2bgo#)\_!kX4MJs"#SNNp>9"ZCK]DNkZ(E80*R@.Q:(ao]r!&7:3cG:%5pTm=&k2J9PmLLs6APK-1oZmnp*S8k\<"MTp:U=5ro0R]2EL+kl]&($q_DFlDn(d`MMV<J'.Q6Y\`$5F@_jpYnVpR".3T$4QCmVWqo1tY[ZThQ3eZ_`"+@&b(4$9!T+:s6JH^dP>`n(p5m@'2Wk,o\>p?*Jc!EX'f/4bkZ:t.^,GhT#7Z,W66Ng[l&j`Uo#(hM56rJrS0b";QI&2_=R'3*2RdV#hR,N/t'$tE3Z"R0\Y34D!I0!>,$\jl(A,sI,*.%S:@eb-!$PpY'8Ya(B]mAXdaaE?ahN=u>)/OP\,eV9=6IchQ.5R*%r+0ZqgZR:;h`gDFj7;gcB6#;BNY@jH&E8MA>6Bbl6^DMOh;_qfGf&':\:YhO1d+kBp^2=0h'Ad[1h^9e@s4G4\upld3RSc)m;^_-(,jRc7@b6seQ2cFB9sG5hP(m8aSe]Lg9nL^MY3b.U;uL@b2tG95l[q+e!,ZMP^mIg`pl.*Tu`er0[iUK6t#me]m%b++DCh]X@b8"50,23FEZJ7F(',PqcHlOM>9NqeMhd;@&Z448GJXZ]Odj9'ht+t)o8:#<$2J_@@TCo@\H&AKOI0WKM:ZKrD5S_Dh7KBnuR:YClij,c&m##24XX!aNQ?mFZp$L+'D8qZ4/2lH<M/+()Gp>a<VAGJ@oIlQUJ(JgQ`6M7FN8>L_*gA^l%32/%O>jp8Gk;.(^WrENo[r6\Nrf%CY*oX#YKd;kqQ\ZLhXcPmfPi=:!,];InoT8h(S4CXe!W>2A'?B.Z_5g`R1'RYGI'[SEc[6.MLHod[&Q!(FUO")^(-#r&N*f7K:)@@ZZ2*P0F[ln+MQQjsQBOH_M(8D]_5pK#87QgcQS)56SLOPd5&k?jM&4pnG`3UA!<%a:tYP=qlF'nU);+Jp3f>:r+C&q4&?Y+@=^0K+:27F/.P+*XXFLZXJA=IUHsTkkjtq@."')b-R-[GPdGi6=a\)k9$H@jQp)R^Xan3]hrKZ;=m@LO"g^R<$H=8WVT^OY5l)iR[9Ddi%TVc%gI@_=c;M2BM(jIm["/'"u(6aW&XD2ME3m@1:?1Vp!Ja!Fla>4Ja!+^nNc54d`oiT'g3!I$5-*nP&[(Y\]R=^YBCOqli2"N\PQ][(5Cm^Fsnik!RNlC*d]rfGB'&X-G([q)P(>0YTd(70EqTjQm?4.X9:Hi/goT%2e,j^gCj6l4'W,+7Oi;/IXUgb!bE\9nQrD?-ast3chUSXTF)1\B*>$Y2S6[VRF>7??X7G$7:E"_4]]<1t\@k2;tmrc;P+e!M,\2F',jt=OA(n4G>jFMu0e;'ms#/c[_3bf=?)9:AtbV.b3&~>endstream
+/P 4 0 R
+>>
+endobj
+12 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 320.9466 746.5898 356.1594 758.5898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057adhamqaneer\056github\056io\057portfolio\057)
+>>
+/P 4 0 R
+>>
 endobj
 xref
-0 12
+0 13
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000503 00000 n 
-0000000768 00000 n 
-0000000949 00000 n 
-0000001184 00000 n 
-0000001253 00000 n 
-0000001534 00000 n 
-0000001594 00000 n 
+0000000015 00000 n 
+0000000117 00000 n 
+0000000176 00000 n 
+0000000225 00000 n 
+0000000463 00000 n 
+0000000654 00000 n 
+0000008927 00000 n 
+0000008968 00000 n 
+0000009075 00000 n 
+0000009187 00000 n 
+0000009412 00000 n 
+0000009604 00000 n 
 trailer
 <<
-/ID 
-[<3be55a57cf9652f1c011016dc30e91a5><3be55a57cf9652f1c011016dc30e91a5>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 9 0 R
-/Root 8 0 R
-/Size 12
+/Size 13
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-4372
+9813
 %%EOF
