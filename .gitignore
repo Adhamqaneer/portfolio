@@ -24,3 +24,29 @@
 .DS_Store
 Thumbs.db
 node_modules/
+
+# Local previews and packaged copies
+/screenshots/
+/previews/
+/exports/
+/Adham-Portfolio*.zip
+/[0-9][0-9][0-9].png
+/[0-9][0-9][0-9][0-9].png
+
+# Browser tests and reports
+/playwright-report/
+/test-results/
+/blob-report/
+/coverage/
+/.nyc_output/
+
+# Temporary files, logs and backups
+.cache/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+~$*
+desktop.ini
