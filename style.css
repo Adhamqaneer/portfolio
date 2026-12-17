@@ -158,3 +158,13 @@ nav.open{flex-direction:column;gap:24px}
  }
 }
 .toolbox li:hover{color:var(--accent);border-color:var(--glow);background:var(--wash)}
+
+.intro{container-type:inline-size}
+.actions{gap:10px}
+.actions a{justify-content:center;white-space:nowrap;padding-inline:15px;gap:8px}
+.actions a[download]:hover{border-color:var(--accent);background:var(--wash)}
+@container (max-width:480px){
+ .actions{display:grid;grid-template-columns:1fr 1.2fr;max-width:380px}
+ .actions .primary{grid-column:1/-1}
+ .actions a{padding-inline:6px;font-size:14px}
+}
