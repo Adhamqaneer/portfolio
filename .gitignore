@@ -1,0 +1,26 @@
+# Local screenshots and export
+/1360.png
+/390.png
+/experience.png
+/skills.png
+/light.png
+/red.png
+/Adham-Portfolio.zip
+
+# Unused icons from earlier layouts
+/assets/docker.svg
+/assets/jira.svg
+/assets/postgresql.svg
+/assets/pytorch.svg
+/assets/react.svg
+/assets/typescript.svg
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/
