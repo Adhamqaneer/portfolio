@@ -142,7 +142,7 @@ nav.open{flex-direction:column;gap:24px}
 .timeline>li:focus{outline:none}
 .timeline>li:focus-visible{outline:1px solid var(--glow);outline-offset:9px;border-radius:8px}
 .timeline>li:is(:hover,:focus-visible,.touched),
-.timeline:not(:has(>li:is(:hover,:focus-visible,.touched)))>li:last-child{
+.timeline:not(:has(>li:is(:hover,:focus-visible,.touched)))>li:first-child{
  --dot:var(--accent);
  --halo:0 0 0 6px var(--wash),0 0 17px var(--glow)
 }
